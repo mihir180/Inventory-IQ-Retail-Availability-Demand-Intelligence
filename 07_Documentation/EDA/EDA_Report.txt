@@ -1,0 +1,73 @@
+INVENTORY IQ - EXPLORATORY DATA ANALYSIS
+
+Processing: cleaned_train.parquet
+
+Completed: 4,500,000 rows
+
+Processing: cleaned_eval.parquet
+
+Completed: 350,000 rows
+
+OVERALL BUSINESS KPIs
+Total records: 4,850,000
+Total normalized sales: 4,911,229.31
+Average normalized sales: 1.0126
+Stockout records: 2,135,444
+Stockout rate: 44.03%
+Total recorded stockout hours: 15,325,567
+Average stockout hours per record: 3.16
+Zero-sales records: 215,323
+Zero sales with stockouts: 164,587
+Zero-sales stockout share: 76.44%
+
+PEAK SALES DAY
+Date: 2024-06-30 00:00:00
+Normalized sales: 76,012.49
+
+TOP 10 CATEGORIES BY NORMALIZED SALES
+ Category_Level_1  Records  Total_Sales  Stockout_Records  Total_Stockout_Hours  Zero_Sales  Zero_Sales_With_Stockout  Discount_Anomalies  Average_Sales  Stockout_Rate_Pct  Average_Stockout_Hours  Zero_Sales_Rate_Pct
+                4  1056136  1263666.695            457030               3433754       49675                     44019                   0       1.196500          43.273783                3.251242             4.703466
+               20   536701   709110.132            231049               1677634       28778                     26740                   0       1.321239          43.049855                3.125826             5.362017
+               21   275771   512433.168            127576                838491        9270                      7432                   0       1.858184          46.261572                3.040534             3.361485
+               16   696169   511169.890            353333               2195376        5694                      1650                   0       0.734261          50.753912                3.153510             0.817905
+               29   339112   499639.200            219659               1389296        7497                      4455                   0       1.473375          64.774765                4.096865             2.210774
+               10   275286   205090.729            106897                963432       25688                     24052                   0       0.745010          38.831252                3.499749             9.331386
+               28   193806   203809.000             75415                802669       23222                     20678                   0       1.051613          38.912624                4.141611            11.982085
+                8   279845   196090.190            105051                801343        8359                      6775                   0       0.700710          37.538995                2.863524             2.987011
+               18   227853   139022.097             94003                618661        3920                      1475                   0       0.610139          41.255985                2.715176             1.720407
+               31   185464   128282.900             73742                531418        6144                      3675                   0       0.691686          39.760816                2.865343             3.312772
+
+TOP 10 CATEGORIES BY STOCKOUT RATE
+ Category_Level_1  Records  Total_Sales  Stockout_Records  Total_Stockout_Hours  Zero_Sales  Zero_Sales_With_Stockout  Discount_Anomalies  Average_Sales  Stockout_Rate_Pct  Average_Stockout_Hours  Zero_Sales_Rate_Pct
+               29   339112   499639.200            219659               1389296        7497                      4455                   0       1.473375          64.774765                4.096865             2.210774
+               12     3492     1938.810              1789                 10196         110                        69                   0       0.555215          51.231386                2.919817             3.150057
+               16   696169   511169.890            353333               2195376        5694                      1650                   0       0.734261          50.753912                3.153510             0.817905
+               27    22310    10693.500             11196                 63211         789                       411                   0       0.479314          50.183774                2.833303             3.536531
+                0    35405    18215.310             17315                103379         835                       331                   0       0.514484          48.905522                2.919898             2.358424
+               21   275771   512433.168            127576                838491        9270                      7432                   0       1.858184          46.261572                3.040534             3.361485
+               15    67124    36033.500             30374                195822        1659                       543                   0       0.536820          45.250581                2.917317             2.471545
+               23    29197    18826.100             12811                 75733         445                       173                   0       0.644796          43.877796                2.593862             1.524129
+                9      194       88.000                84                   481           6                         4                   0       0.453608          43.298969                2.479381             3.092784
+                4  1056136  1263666.695            457030               3433754       49675                     44019                   0       1.196500          43.273783                3.251242             4.703466
+
+PROMOTION ANALYSIS
+ Promotion_Flag  Records  Total_Sales  Stockout_Records  Total_Stockout_Hours  Zero_Sales  Zero_Sales_With_Stockout  Discount_Anomalies  Average_Sales  Stockout_Rate_Pct  Average_Stockout_Hours  Zero_Sales_Rate_Pct
+              0  3031715  3049866.064           1291232               9342013      152576                    113115                  34       1.005987          42.590811                3.081428             5.032663
+              1  1818285  1861363.246            844212               5983554       62747                     51472                   0       1.023692          46.429025                3.290768             3.450889
+
+HOLIDAY ANALYSIS
+ Holiday_Flag  Records  Total_Sales  Stockout_Records  Total_Stockout_Hours  Zero_Sales  Zero_Sales_With_Stockout  Discount_Anomalies  Average_Sales  Stockout_Rate_Pct  Average_Stockout_Hours  Zero_Sales_Rate_Pct
+            0  3200000  2969792.849           1404512               9889858      150853                    112891                  19       0.928060          43.891000                3.090581             4.714156
+            1  1650000  1941436.461            730932               5435709       64470                     51696                  15       1.176628          44.298909                3.294369             3.907273
+
+STOCKOUT SEVERITY
+Stockout_Severity  Records  Total_Sales  Stockout_Records  Total_Stockout_Hours  Zero_Sales  Zero_Sales_With_Stockout  Discount_Anomalies  Average_Sales  Stockout_Rate_Pct  Average_Stockout_Hours  Zero_Sales_Rate_Pct
+             High   725334   418256.580            725334               8960874      161619                    161619                   4       0.576640              100.0               12.354135            22.282011
+              Low   661154   925799.500            661154               1739680        1959                      1959                   7       1.400278              100.0                2.631278             0.296300
+         Moderate   748956   867545.529            748956               4625013        1009                      1009                   3       1.158340              100.0                6.175280             0.134721
+      No Stockout  2714556  2699627.701                 0                     0       50736                         0                  20       0.994501                0.0                0.000000             1.869035
+
+DATASET SPLIT COMPARISON
+Dataset_Split  Records  Total_Sales  Stockout_Records  Total_Stockout_Hours  Zero_Sales  Zero_Sales_With_Stockout  Discount_Anomalies  Average_Sales  Stockout_Rate_Pct  Average_Stockout_Hours  Zero_Sales_Rate_Pct
+   Evaluation   350000   417568.523            143438               1014031       14563                     10771                   0       1.193053          40.982286                2.897231             4.160857
+        Train  4500000  4493660.787           1992006              14311536      200760                    153816                  34       0.998591          44.266800                3.180341             4.461333

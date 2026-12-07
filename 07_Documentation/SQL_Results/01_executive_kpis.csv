@@ -1,0 +1,2 @@
+Total_Records,Total_Stores,Total_Products,Total_Cities,Total_Categories,Total_Normalized_Sales,Average_Normalized_Sales,Stockout_Records,Stockout_Rate_Pct,Stockout_Free_Rate_Pct,Total_Stockout_Hours,Average_Stockout_Hours,Zero_Sales_Rate_Pct
+4850000,898,865,18,32,4911229.31,1.0126,2135444.0,44.03,55.97,15325567.0,3.16,4.44

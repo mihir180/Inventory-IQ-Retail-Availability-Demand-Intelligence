@@ -1,0 +1,8 @@
+Day_Number,Day_Name,Number_Of_Days,Total_Records,Total_Normalized_Sales,Average_Daily_Sales,Average_Sales_Per_Record,Stockout_Rate_Pct,Average_Stockout_Hours
+0,Sunday,14,700000,856463.76,61175.98,1.2235,48.03,3.6
+1,Monday,14,700000,665324.67,47523.19,0.9505,45.64,3.23
+2,Tuesday,14,700000,680376.52,48598.32,0.972,47.24,3.34
+3,Wednesday,13,650000,599107.43,46085.19,0.9217,44.32,3.1
+4,Thursday,14,700000,618335.91,44166.85,0.8833,41.4,2.96
+5,Friday,14,700000,657864.78,46990.34,0.9398,38.7,2.76
+6,Saturday,14,700000,833756.24,59554.02,1.1911,42.89,3.14

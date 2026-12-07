@@ -1,0 +1,41 @@
+INVENTORY IQ - DIMENSION VALIDATION
+
+============================================================
+01 - Dataset Summary
+============================================================
+ Total_Records  Total_Dates  Total_Stores  Total_Products  Total_Cities
+       4850000           97           898             865            18
+
+============================================================
+02 - Store Mapping Conflicts
+============================================================
+No conflicts found.
+
+============================================================
+03 - Product Mapping Conflicts
+============================================================
+No conflicts found.
+
+============================================================
+04 - Duplicate Fact Keys
+============================================================
+ Duplicate_Key_Groups
+                    0
+
+============================================================
+05 - Missing Dimension Keys
+============================================================
+ Missing_Dates  Missing_Stores  Missing_Products  Missing_Cities  Missing_Product_Attributes
+             0               0                 0               0                           0
+
+============================================================
+06 - Store Product Coverage
+============================================================
+ Store_Product_Combinations  Minimum_Days  Maximum_Days  Complete_Series
+                      50000            97            97            50000
+
+============================================================
+07 - Daily Record Consistency
+============================================================
+ Minimum_Records  Maximum_Records  Total_Days
+           50000            50000          97

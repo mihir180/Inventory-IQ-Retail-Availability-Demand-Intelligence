@@ -1,0 +1,48 @@
+INVENTORY IQ - POWER BI MODEL SETUP
+
+============================================================
+CREATING: Dim_Date
+Rows: 97
+File size: 0.003 MB
+Status: PASSED
+
+============================================================
+CREATING: Dim_Product
+Rows: 865
+File size: 0.014 MB
+Status: PASSED
+
+============================================================
+CREATING: Dim_Store
+Rows: 898
+File size: 0.009 MB
+Status: PASSED
+
+============================================================
+CREATING: Dim_City
+Rows: 18
+File size: 0.000 MB
+Status: PASSED
+
+============================================================
+CREATING: Dim_Category
+Rows: 32
+File size: 0.001 MB
+Status: PASSED
+
+============================================================
+CREATING: Dim_Hour
+Rows: 24
+File size: 0.001 MB
+Status: PASSED
+
+============================================================
+CREATING: Fact_Daily
+Rows: 4,850,000
+File size: 18.147 MB
+Status: PASSED
+
+============================================================
+FACT TABLE KPI VERIFICATION
+ Total_Records  Total_Normalized_Sales  Stockout_Records  Total_Stockout_Hours  Stockout_Rate_Pct
+       4850000              4911229.31         2135444.0            15325567.0              44.03

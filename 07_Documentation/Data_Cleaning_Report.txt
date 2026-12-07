@@ -1,0 +1,21 @@
+INVENTORY IQ - DATA CLEANING REPORT
+
+Processing train.parquet
+
+Source rows: 4,500,000
+Processed rows: 4,500,000
+Flagged discount records: 34
+Saved rows: 4,500,000
+Final columns: 23
+Row count validation: PASSED
+Saved file: cleaned_train.parquet
+
+Processing eval.parquet
+
+Source rows: 350,000
+Processed rows: 350,000
+Flagged discount records: 0
+Saved rows: 350,000
+Final columns: 23
+Row count validation: PASSED
+Saved file: cleaned_eval.parquet

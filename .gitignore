@@ -1,0 +1,38 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# IDE and AI configuration
+.qodo/
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Raw datasets
+01_Raw_Data/*
+!01_Raw_Data/.gitkeep
+
+# Cleaned datasets
+02_Cleaned_Data/*
+!02_Cleaned_Data/.gitkeep
+
+# DuckDB database
+*.duckdb
+*.duckdb.wal
+
+# Temporary files
+*.tmp
+*.log
+~$*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment secrets
+.env
+.env.*

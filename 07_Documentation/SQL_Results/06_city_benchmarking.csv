@@ -1,0 +1,19 @@
+City_ID,Total_Records,Total_Stores,Total_Products,Total_Normalized_Sales,Average_Sales,Stockout_Rate_Pct,Overall_Benchmark_Pct,Benchmark_Difference_PP,Average_Stockout_Hours,Performance_Status
+9,19109,6,72,17826.42,0.9329,50.9,44.03,6.87,3.47,Above Benchmark - Higher Risk
+2,39479,11,116,38181.95,0.9671,50.0,44.03,5.97,3.23,Above Benchmark - Higher Risk
+1,43747,14,87,44253.18,1.0116,48.06,44.03,4.03,3.3,Above Benchmark - Higher Risk
+15,77891,17,170,73756.54,0.9469,47.11,44.03,3.08,3.19,Above Benchmark - Higher Risk
+13,226592,90,197,226182.18,0.9982,46.95,44.03,2.92,3.4,Above Benchmark - Higher Risk
+7,43068,20,93,40902.73,0.9497,46.55,44.03,2.52,3.24,Above Benchmark - Higher Risk
+14,47821,9,143,51103.37,1.0686,44.58,44.03,0.55,3.39,Above Benchmark - Higher Risk
+12,496349,107,299,470790.95,0.9485,44.4,44.03,0.37,3.26,Above Benchmark - Higher Risk
+6,231248,43,210,241579.42,1.0447,44.16,44.03,0.13,3.24,Above Benchmark - Higher Risk
+16,439216,89,258,441998.33,1.0063,44.08,44.03,0.05,3.13,Above Benchmark - Higher Risk
+0,2503667,290,449,2594504.43,1.0363,43.9,44.03,-0.13,3.07,Below Benchmark - Lower Risk
+11,181390,38,229,210493.18,1.1604,43.3,44.03,-0.73,3.11,Below Benchmark - Lower Risk
+4,110677,34,135,151812.48,1.3717,42.17,44.03,-1.86,3.09,Below Benchmark - Lower Risk
+5,65669,15,152,58666.8,0.8934,41.79,44.03,-2.24,3.11,Below Benchmark - Lower Risk
+10,35405,6,121,40959.38,1.1569,41.28,44.03,-2.75,3.12,Below Benchmark - Lower Risk
+17,25511,5,107,28488.04,1.1167,41.19,44.03,-2.84,3.03,Below Benchmark - Lower Risk
+3,256856,101,173,174688.45,0.6801,40.98,44.03,-3.05,3.61,Below Benchmark - Lower Risk
+8,6305,3,30,5041.48,0.7996,36.86,44.03,-7.17,3.18,Below Benchmark - Lower Risk

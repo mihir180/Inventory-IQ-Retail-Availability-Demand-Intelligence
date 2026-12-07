@@ -1,0 +1,41 @@
+{
+  "name": "Inventory IQ",
+  "dataColors": [
+    "#7026BD",
+    "#B58AE3",
+    "#4C167D",
+    "#E5486D",
+    "#16A34A",
+    "#F59E0B",
+    "#9274B5",
+    "#DCC4F3"
+  ],
+  "background": "#F5F3FA",
+  "foreground": "#292038",
+  "tableAccent": "#7026BD",
+  "good": "#16A34A",
+  "neutral": "#F59E0B",
+  "bad": "#E5486D",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#4C167D"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 11,
+      "color": "#70667C"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#4C167D"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#292038"
+    }
+  }
+}

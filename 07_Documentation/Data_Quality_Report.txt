@@ -1,0 +1,119 @@
+INVENTORY IQ - DATA QUALITY REPORT
+
+============================================================
+VALIDATING: train.parquet
+============================================================
+Total rows: 4,500,000
+Total columns: 19
+
+MISSING VALUES
+city_id: 0 (0.00%)
+store_id: 0 (0.00%)
+management_group_id: 0 (0.00%)
+first_category_id: 0 (0.00%)
+second_category_id: 0 (0.00%)
+third_category_id: 0 (0.00%)
+product_id: 0 (0.00%)
+dt: 0 (0.00%)
+sale_amount: 0 (0.00%)
+hours_sale: 0 (0.00%)
+stock_hour6_22_cnt: 0 (0.00%)
+hours_stock_status: 0 (0.00%)
+discount: 0 (0.00%)
+holiday_flag: 0 (0.00%)
+activity_flag: 0 (0.00%)
+precpt: 0 (0.00%)
+avg_temperature: 0 (0.00%)
+avg_humidity: 0 (0.00%)
+avg_wind_level: 0 (0.00%)
+
+DATE RANGE
+Start date: 2024-03-28 00:00:00
+End date: 2024-06-25 00:00:00
+Invalid or missing dates: 0
+
+RETAIL NETWORK
+Unique cities: 18
+Unique stores: 898
+Unique products: 865
+Primary categories: 32
+
+DUPLICATE KEY CHECK
+Duplicate key occurrences: 0
+
+SALES VALIDATION
+Minimum sales: 0.0
+Maximum sales: 44.9
+Negative sales records: 0
+Zero sales records: 200,760
+
+DISCOUNT VALIDATION
+Minimum discount: 0.0
+Maximum discount: 1.088
+Negative discount values: 0
+
+STOCKOUT VALIDATION
+Minimum stockout hours: 0
+Maximum stockout hours: 16
+Negative stockout hours: 0
+Records with stockouts: 1,992,006
+Records without stockouts: 2,507,994
+
+============================================================
+VALIDATING: eval.parquet
+============================================================
+Total rows: 350,000
+Total columns: 19
+
+MISSING VALUES
+city_id: 0 (0.00%)
+store_id: 0 (0.00%)
+management_group_id: 0 (0.00%)
+first_category_id: 0 (0.00%)
+second_category_id: 0 (0.00%)
+third_category_id: 0 (0.00%)
+product_id: 0 (0.00%)
+dt: 0 (0.00%)
+sale_amount: 0 (0.00%)
+hours_sale: 0 (0.00%)
+stock_hour6_22_cnt: 0 (0.00%)
+hours_stock_status: 0 (0.00%)
+discount: 0 (0.00%)
+holiday_flag: 0 (0.00%)
+activity_flag: 0 (0.00%)
+precpt: 0 (0.00%)
+avg_temperature: 0 (0.00%)
+avg_humidity: 0 (0.00%)
+avg_wind_level: 0 (0.00%)
+
+DATE RANGE
+Start date: 2024-06-26 00:00:00
+End date: 2024-07-02 00:00:00
+Invalid or missing dates: 0
+
+RETAIL NETWORK
+Unique cities: 18
+Unique stores: 898
+Unique products: 865
+Primary categories: 32
+
+DUPLICATE KEY CHECK
+Duplicate key occurrences: 0
+
+SALES VALIDATION
+Minimum sales: 0.0
+Maximum sales: 49.9
+Negative sales records: 0
+Zero sales records: 14,563
+
+DISCOUNT VALIDATION
+Minimum discount: 0.0
+Maximum discount: 1.0
+Negative discount values: 0
+
+STOCKOUT VALIDATION
+Minimum stockout hours: 0
+Maximum stockout hours: 16
+Negative stockout hours: 0
+Records with stockouts: 143,438
+Records without stockouts: 206,562
